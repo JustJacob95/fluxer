@@ -18,7 +18,7 @@
  */
 
 import {useLingui} from '@lingui/react/macro';
-import {ListPlusIcon, SnowflakeIcon} from '@phosphor-icons/react';
+import {ListPlusIcon, CopyIcon} from '@phosphor-icons/react';
 import {clsx} from 'clsx';
 import {observer} from 'mobx-react-lite';
 import React from 'react';
@@ -64,7 +64,7 @@ export const ProfileCardActions: React.FC<ProfileCardActionsProps> = observer(({
 							onClick={() => TextCopyActionCreators.copy(i18n, userId)}
 							className={styles.copyIdButton}
 						>
-							<SnowflakeIcon weight="bold" className={clsx(styles.iconMedium, styles.copyIdIconWrapper)} />
+							<CopyIcon weight="bold" className={clsx(styles.iconMedium, styles.copyIdIconWrapper)} />
 						</button>
 					</Tooltip>
 				</FocusRing>
